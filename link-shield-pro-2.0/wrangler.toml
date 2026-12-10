@@ -1,0 +1,10 @@
+name = "link-shield-pro"
+main = "src/index.ts"
+compatibility_date = "2026-12-10"
+[[kv_namespaces]]
+binding = "DATA"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+[vars]
+TURNSTILE_SITE_KEY = "REPLACE_WITH_TURNSTILE_SITE_KEY"
+# Configure encrypted secrets with wrangler secret put:
+# ADMIN_PIN, TURNSTILE_SECRET, COOKIE_SECRET
